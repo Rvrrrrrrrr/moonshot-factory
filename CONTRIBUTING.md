@@ -1,0 +1,2 @@
+# Contributing
+Share only approved, redacted observations. Describe skill version, mode, question or intervention, observed impact, missing context and proposed change. Include a counterexample or test case. Maintainers review for usefulness, bias, privacy, redundancy and regression; test against evaluations/ before merging and record decision in changelog. No automatic canonical self-edits. Do not include transcripts or third-party identifying details.

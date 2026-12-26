@@ -1,0 +1,2 @@
+# Fictional example
+A participant interested in ecology and architecture uncovers a local settlement knowledge exchange; agent asks for counterevidence and tests ten interviews. No claim of real participant or validation.

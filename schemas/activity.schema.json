@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "type": {
+      "enum": [
+        "started",
+        "completed",
+        "private_logged",
+        "experiment_initiated"
+      ]
+    },
+    "journey_id": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "skill_version": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "mode": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "consent": {
+      "const": true
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "consent"
+  ]
+}

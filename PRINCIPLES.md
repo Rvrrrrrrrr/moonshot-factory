@@ -1,0 +1,2 @@
+# Principles
+Discovery before commitment; expand before narrowing. Important problems over fashionable solutions. Distinguish evidence and confidence. Seek compounding positive impact while testing limits. Respect affected communities, local knowledge, attribution, consent and human agency. Keep private work private. Preserve freedom to stop. Think in decades; act in days. The methodology is experimental, not a validated assessment.

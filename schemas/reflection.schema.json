@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "skill_version": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "mode": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "human": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "agent": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "improvements": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "outcomes": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "consent": {
+      "const": true
+    }
+  },
+  "required": [
+    "skill_version",
+    "mode",
+    "improvements",
+    "consent"
+  ]
+}

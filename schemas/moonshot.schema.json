@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "schema_version": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "ambition": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "vision": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "problem": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "insight": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "why_now": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "beneficiaries": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "transformative_potential": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "leverage": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "evidence": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "assumptions": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "uncertainties": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "risks": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "first_experiment": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "next_milestone": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "contributors": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "resources": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "creator": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "links": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "visual_assets": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "created_at": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "updated_at": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "skill_version": {
+      "type": "string",
+      "maxLength": 5000
+    },
+    "visibility": {
+      "enum": [
+        "private",
+        "public"
+      ]
+    },
+    "maturity": {
+      "enum": [
+        "Discovery",
+        "Concept",
+        "Research",
+        "Experiment",
+        "Demonstration",
+        "Realisation"
+      ]
+    },
+    "category": {
+      "enum": [
+        "Intelligence & technology",
+        "Science",
+        "Nature & ecology",
+        "Places & architecture",
+        "Education & human development",
+        "Culture & creativity",
+        "Energy & resources",
+        "Economics & institutions",
+        "Other"
+      ]
+    }
+  },
+  "required": [
+    "title",
+    "ambition",
+    "category",
+    "maturity",
+    "visibility"
+  ]
+}

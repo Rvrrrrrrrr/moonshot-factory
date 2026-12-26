@@ -1,0 +1,8 @@
+{
+  "skill_version": "0.1.0",
+  "mode": "Spark",
+  "human": "Illustrative: trade-offs exposed a disagreement.",
+  "agent": "Hypothesis: ask context first.",
+  "improvements": "Add a counterexample exercise.",
+  "consent": true
+}
