@@ -4,7 +4,7 @@
 Moonshot Mode is an open discovery method for humans and AI agents. It guides a person through six acts (Exploration, Clarity, Perspective, Invention, Conviction, Realisation) to find an extraordinary ambition and design the smallest useful first experiment. No account, proprietary AI interface or platform dependency.
 
 ## Use it with any AI
-- **Any conversational AI:** attach `MASTER-PROMPT.txt` and `assets/workbook.pdf`, then say "Enter Moonshot Mode." Choose Spark (10–15 min), Discovery (45–90 min) or Expedition (across sessions).
+- **Any conversational AI:** attach `Moonshots-Master-Prompts.txt` and `assets/Moonshots-Workbook.pdf`, then say "Enter Moonshot Mode." Choose Spark (10–15 min), Discovery (45–90 min) or Expedition (across sessions).
 - **Agents that support skills:** install this folder as a skill, following that agent's own instructions. `SKILL.md` is the entry point.
 - `templates/` and `schemas/` keep the outputs portable; `examples/` holds fictional samples.
 

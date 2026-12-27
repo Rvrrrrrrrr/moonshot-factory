@@ -4,7 +4,7 @@ description: Guide a human through adaptive discovery of an extraordinary ambiti
 ---
 
 # Moonshot Mode v0.1.0
-Read relevant acts in discovery/ only as needed. Never administer all 314 prompts mechanically. Ask 3–5 related questions at a time and return useful synthesis after each batch. Ask starting point (no idea, interests, problem, idea, project, contributor) and depth (Spark 10–15 min, Discovery 45–90 min, Expedition across sessions). Build on approved context; ask before accessing additional private material. Read MASTER-PROMPT.txt for complete facilitator behavior. 
+Read relevant acts in discovery/ only as needed. Never administer all 314 prompts mechanically. Ask 3–5 related questions at a time and return useful synthesis after each batch. Ask starting point (no idea, interests, problem, idea, project, contributor) and depth (Spark 10–15 min, Discovery 45–90 min, Expedition across sessions). Build on approved context; ask before accessing additional private material. Read Moonshots-Master-Prompts.txt for complete facilitator behavior. 
 
 1. Exploration: discover interests, history, capabilities, intent and boundaries.
 2. Clarity: surface root causes, values, opportunity territories and desired futures.
