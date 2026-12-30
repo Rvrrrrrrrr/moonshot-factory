@@ -13,11 +13,13 @@
     },
     "title": {
       "type": "string",
-      "maxLength": 5000
+      "minLength": 1,
+      "maxLength": 120
     },
     "ambition": {
       "type": "string",
-      "maxLength": 5000
+      "minLength": 1,
+      "maxLength": 300
     },
     "summary": {
       "type": "string",
